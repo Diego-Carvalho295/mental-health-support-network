@@ -1,21 +1,43 @@
 # Mental Health Support Network
 
-Peer-led mental health platform connecting individuals with similar experiences through anonymous support groups, trained moderators, crisis resources, and professional referrals.
+Decentralized mental health platform providing peer support, professional counseling access, and wellness resource sharing with privacy protection.
+
+## Overview
+
+Built on Stacks blockchain for anonymous support groups, therapist matching, crisis intervention protocols, and mental health resource libraries.
 
 ## Features
-- Anonymous support groups by experience type
-- Trained peer moderators with lived experience
-- 24/7 community forums
-- Crisis detection and professional escalation
-- Mood tracking and coping strategies
-- Professional therapist connections
+
+- **Anonymous Peer Support**: Privacy-preserved support group matching
+- **Professional Counseling**: Therapist credentialing and availability
+- **Crisis Intervention**: Emergency response integration
+- **Resource Library**: Mental health resource curation and tracking
+- **Support Groups**: Topic-based anonymous group sessions
+- **Wellness Tracking**: Private progress monitoring
 
 ## Smart Contracts
-### community-connector.clar
-Group matching, anonymous participation, moderator management, crisis protocols, resource sharing, professional referrals.
 
-### wellness-tracker.clar
-Mood tracking, crisis resources, coping techniques, medication adherence, stigma reduction, treatment integration.
+### wellness-support-coordinator
+- Anonymous peer support matching
+- Professional counselor management
+- Crisis intervention protocols
+- Resource library curation
+- Support group coordination
+
+## Getting Started
+
+```bash
+git clone <repository-url>
+cd mental-health-support-network
+npm install
+clarinet check
+npm test
+```
+
+## Privacy
+
+All personal information is encrypted and anonymized. Crisis situations trigger immediate response protocols while maintaining privacy.
 
 ## License
+
 MIT License
