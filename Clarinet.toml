@@ -10,6 +10,11 @@ path = 'contracts/community-connector.clar'
 clarity_version = 3
 epoch = 'latest'
 
+[contracts.wellness-support-coordinator]
+path = 'contracts/wellness-support-coordinator.clar'
+clarity_version = 3
+epoch = 'latest'
+
 [contracts.wellness-tracker]
 path = 'contracts/wellness-tracker.clar'
 clarity_version = 3
