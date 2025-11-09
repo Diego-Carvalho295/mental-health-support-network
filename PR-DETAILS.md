@@ -1,15 +1,35 @@
-## Summary
-Peer-led mental health platform with anonymous support groups, crisis resources, and professional integration.
+## Overview
 
-## Contracts
-### community-connector.clar (120 lines)
-Group matching, moderator management, crisis protocols, resource sharing, professional referrals.
+Mental health support platform with anonymous peer support, professional counseling, crisis intervention, and wellness resources.
 
-### wellness-tracker.clar (115 lines)
-Mood tracking, coping strategies, crisis resources, medication adherence, treatment integration.
+## Changes
 
-## Technical Highlights
-**235 lines** total. Anonymous participation, crisis escalation, effectiveness tracking.
+### Smart Contract: wellness-support-coordinator
 
-## Testing
-Contracts pass `clarinet check`.
+**Anonymous User Registration** - Privacy-preserved identity hashing
+
+**Professional Counseling** - Counselor verification and availability tracking
+
+**Support Groups** - Topic-based anonymous groups
+
+**Crisis Intervention** - Severity-level reporting with authorized responders
+
+**Resource Library** - Mental health resource curation
+
+## Technical Implementation
+
+### Key Functions
+- `register-user`, `register-counselor`: Registration
+- `verify-counselor`: Credential verification
+- `create-support-group`, `join-support-group`: Groups
+- `schedule-session`, `complete-session`: Sessions
+- `report-crisis`, `resolve-crisis`: Crisis management
+- `add-resource`: Resource contribution
+
+### Privacy Features
+- Identity hashing for anonymity
+- Encrypted session notes
+- Anonymous group participation
+
+## Use Cases
+- Peer support, professional therapy, crisis intervention, mental health education
